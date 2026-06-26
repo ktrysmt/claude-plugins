@@ -11,6 +11,14 @@
         "url": "https://github.com/ktrysmt/llmwiki"
       },
       "description": "Generate and maintain an entity-based knowledge wiki with contradiction management"
+    },
+    {
+      "name": "stop-slop-ja",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ktrysmt/stop-slop-ja"
+      },
+      "description": "Remove AI writing patterns from Japanese prose: monotonous sentence endings, conjunction overuse, excess katakana/jargon, over-politeness, template headings, and over-formatting"
     }
   ]
 }
