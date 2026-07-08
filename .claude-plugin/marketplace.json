@@ -13,6 +13,14 @@
       "description": "Generate and maintain an entity-based knowledge wiki with contradiction management"
     },
     {
+      "name": "fablish",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ktrysmt/fablish"
+      },
+      "description": "Contract-driven long-horizon execution protocol: goal contract before acting, parallel decomposition, evidence-grounded checkpoints, fresh-context verification, and persistent lessons"
+    },
+    {
       "name": "stop-slop-ja",
       "source": {
         "source": "url",
