@@ -18,7 +18,7 @@
         "source": "url",
         "url": "https://github.com/ktrysmt/fablish"
       },
-      "description": "Contract-driven long-horizon execution protocol: goal contract before acting, parallel decomposition, evidence-grounded checkpoints, fresh-context verification, and issue-based upstreaming of universal lessons"
+      "description": "Contract-driven long-horizon execution protocol: goal contract before acting, parallel decomposition, evidence-grounded checkpoints, interval and fresh-context verification, and curated lessons routed through reviewed channels"
     },
     {
       "name": "stop-slop-ja",
