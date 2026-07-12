@@ -27,6 +27,14 @@
         "url": "https://github.com/ktrysmt/stop-slop-ja"
       },
       "description": "Remove AI writing patterns from Japanese prose: monotonous sentence endings, conjunction overuse, excess katakana/jargon, over-politeness, template headings, and over-formatting"
+    },
+    {
+      "name": "breakthrough",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ktrysmt/breakthrough"
+      },
+      "description": "Competitive search protocol for verifier-strong problems where the approach is unknown: independent approach-family portfolio, blocked-route ledger, adversarial audit, artifact-only return gate"
     }
   ]
 }
